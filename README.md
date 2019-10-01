@@ -9,6 +9,7 @@ go get git.wow.st/gmp/clip
 ## API:
 
 ```go
+package clip
 
 // Clear clears the general pasteboard
 func Clear()
