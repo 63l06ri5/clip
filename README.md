@@ -3,7 +3,7 @@
 A tiny library to access the MacOS clipboard (a.k.a. NSPasteboard).
 
 ```go
-go get git.wow.st/gmp/clip
+go get git.wow.st/63l06ri5/clip
 ```
 
 ## API:
@@ -20,4 +20,3 @@ func Set(string) bool
 // Get retrieves the string currently on the pasteboard.
 func Get() string
 ```
-
