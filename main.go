@@ -58,7 +58,7 @@ func GetFileList() []string {
 		return result
 	} else {
 		filesStr := ret.String()
-		arr := strings.Split(filesStr, pb.FilesDelimeter)
+		arr := strings.Split(filesStr, ns.FilesDelimeter)
 		for _, item := range arr {
 			if strings.HasPrefix(item, uriPrefix) {
 				result = append(result, item[uriPrefixLength:])
