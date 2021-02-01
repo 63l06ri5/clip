@@ -44,6 +44,7 @@ func PasteFileList(filePaths []string) {
 	if pb == nil {
 		pb = ns.NSPasteboardGeneralPasteboard()
 	}
+	pb.ClearContents()
 	pb.PasteFileList(filePaths)
 }
 
