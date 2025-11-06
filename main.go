@@ -3,7 +3,7 @@ package clip
 import (
 	"strings"
 
-	"git.wow.st/63l06ri5/clip/ns"
+	"github.com/63l06ri5/clip/ns"
 )
 
 var pb *ns.NSPasteboard

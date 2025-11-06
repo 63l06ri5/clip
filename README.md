@@ -3,7 +3,7 @@
 A tiny library to access the MacOS clipboard (a.k.a. NSPasteboard).
 
 ```go
-go get git.wow.st/63l06ri5/clip
+go get github.com/63l06ri5/clip
 ```
 
 ## API:
